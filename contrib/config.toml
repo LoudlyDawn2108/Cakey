@@ -1,0 +1,29 @@
+# ~/.config/cakey/config.toml
+
+# Bật tiếng Việt khi khởi động
+start_enabled = true
+
+# false: hòa, thủy (kiểu cũ, mặc định Unikey)   true: hoà, thuỷ
+modern_tone = false
+
+# Phím chuyển Việt/Anh: "ctrl+shift", "alt+z" hoặc "" (tắt)
+toggle_hotkey = "ctrl+shift"
+
+# Hiện thông báo khi chuyển chế độ
+notify = true
+
+# Các cửa sổ (class trong `hyprctl clients`) luôn gõ tiếng Anh
+exclude_classes = []
+
+# Backspace ngay sau chữ bị trả về dạng phím thô (gõ nhầm) sẽ bỏ phím cuối và hiện lại
+# chữ trước đó: "dduowcjd" + Backspace → "được"
+backspace_undo = true
+
+# Hiện biểu tượng V/E trên khay hệ thống (có menu cài đặt)
+tray = true
+
+# Sửa lỗi gợi ý tự động (thanh địa chỉ trình duyệt...): với cửa sổ có class chứa
+# một trong các chuỗi này, Cakey gõ 1 ký tự tạm để xóa phần gợi ý đang được bôi
+# đen trước khi xóa chữ. "*" = mọi cửa sổ, [] = tắt.
+# autocomplete_fix = ["chrom", "firefox", "zen", "librewolf", "floorp", "waterfox",
+#                     "brave", "vivaldi", "edge", "opera", "thorium"]
